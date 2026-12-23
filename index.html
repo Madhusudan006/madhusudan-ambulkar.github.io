@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Madhusudan Ambulkar | Data, Systems &amp; DevOps Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sticky Navigation -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo">Madhusudan Ambulkar<span class="grad-text">.</span></a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#about" class="nav-item" data-i18n="nav_about">About</a>
+        <a href="#projects" class="nav-item" data-i18n="nav_projects">Projects</a>
+        <a href="#skills" class="nav-item" data-i18n="nav_skills">Skills</a>
+        <a href="#contact" class="nav-item" data-i18n="nav_contact">Contact</a>
+        <a href="resume.pdf" download="Madhusudan_Ambulkar_Resume.pdf" class="btn btn-sm btn-outline" data-i18n="nav_cv">
+          Download CV
+        </a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="langToggle" class="lang-toggle" aria-label="Switch language" title="Switch language">
+          DE
+        </button>
+        <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark and light mode" title="Toggle theme">
+          <span id="themeIcon">☀️</span>
+        </button>
+        <button id="menuToggle" class="menu-toggle" aria-label="Toggle menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero section">
+      <div class="hero-glow hero-glow-1" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-2" aria-hidden="true"></div>
+
+      <div class="container hero-content">
+        <div class="status-pill reveal">
+          <span class="pulse-dot"></span>
+          <span data-i18n="hero_status">Based in Frankfurt am Main · Open to Werkstudent Roles</span>
+        </div>
+
+        <h1 class="reveal delay-1" data-i18n-html="hero_title">
+          Engineering <span class="grad-text">data pipelines</span>,<br />
+          reliable systems &amp; scalable workflows.
+        </h1>
+
+        <p class="hero-sub reveal delay-2" data-i18n="hero_sub">
+          Turning raw data into predictive models and running them on clean, containerized infrastructure.
+        </p>
+
+        <div class="hero-buttons reveal delay-3">
+          <a href="#projects" class="btn btn-primary" data-i18n="hero_btn_projects">Explore Projects</a>
+          <a href="resume.pdf" download="Madhusudan_Ambulkar_Resume.pdf" class="btn btn-secondary" data-i18n="hero_btn_cv">
+            ↓ Download Resume (PDF)
+          </a>
+        </div>
+
+        <div class="social-row reveal delay-3">
+          <a href="https://github.com/Madhusudan006" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/madhusudan-ambulkar" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          <a href="#contact" data-i18n="hero_contact_link">Contact ↓</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker" data-i18n="about_kicker">01 / Introduction</span>
+          <h2 class="section-title" data-i18n="about_title">About Me</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <h3 class="about-greeting" data-i18n-html="about_greeting">
+              Hello, I'm <span class="grad-text">Madhusudan Ambulkar</span>.
+            </h3>
+            <p class="lead-text" data-i18n-html="about_lead">
+              I'm currently pursuing my <strong>M.Sc. in High Integrity Systems</strong> at Frankfurt University of Applied Sciences,
+              bridging the gap between data workflows and the infrastructure that keeps them running.
+            </p>
+            <p data-i18n="about_body">
+              Whether I'm building forecasting models and ETL pipelines, validating SQL schemas, or containerizing
+              services with Docker, I focus on clean architecture, reproducibility, and reliable execution.
+            </p>
+            <div class="about-cta">
+              <a href="resume.pdf" download="Madhusudan_Ambulkar_Resume.pdf" class="btn btn-primary" data-i18n="about_btn_cv">
+                ↓ Download Full Resume (PDF)
+              </a>
+            </div>
+          </div>
+
+          <div class="card journey-card reveal delay-1">
+            <div class="card-top-bar"></div>
+            <h3 class="journey-heading" data-i18n="journey_title">Background &amp; Milestones</h3>
+            <div class="timeline">
+              <div class="timeline-item">
+                <span class="timeline-dot"></span>
+                <span class="timeline-date" data-i18n="journey_1_date">Present · Frankfurt am Main</span>
+                <h4 data-i18n="journey_1_title">M.Sc. High Integrity Systems</h4>
+                <p class="timeline-org" data-i18n="journey_1_org">Frankfurt University of Applied Sciences</p>
+                <ul class="timeline-points">
+                  <li data-i18n="journey_1_p1">Specializing in system reliability, distributed architecture, containerization, and data-driven software systems.</li>
+                  <li data-i18n="journey_1_p2">Co-architected a containerized R analytics microservice (Home Energy Coach) using Docker, Plumber REST API, and 38 automated unit tests.</li>
+                  <li data-i18n="journey_1_p3">Applied statistical modeling, SQL schema design, and PlantUML architecture documentation across engineering projects.</li>
+                </ul>
+              </div>
+
+              <div class="timeline-item">
+                <span class="timeline-dot"></span>
+                <span class="timeline-date" data-i18n="journey_2_date">Prior Experience · Software Support</span>
+                <h4 data-i18n="journey_2_title">Technical Software Support</h4>
+                <p class="timeline-org">eClinicalWorks</p>
+                <ul class="timeline-points">
+                  <li data-i18n="journey_2_p1">Managed sensitive healthcare billing and claims datasets using SQL to validate database schema updates and ensure regulatory compliance.</li>
+                  <li data-i18n-html="journey_2_p2">Authored Standard Operating Procedures (SOPs) and troubleshooting playbooks that reduced incident escalation times by <strong>15%</strong>.</li>
+                  <li data-i18n="journey_2_p3">Collaborated with engineering and operations teams to diagnose production software issues and maintain high service reliability.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section: 1 Featured + 2 Hover/Tap Expandable -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker" data-i18n="proj_kicker">02 / Engineering Work</span>
+          <h2 class="section-title" data-i18n="proj_title">Projects</h2>
+          <p class="section-desc" data-i18n="proj_desc">
+            A mix of data science, ETL pipelines, and containerized services. Hover or tap the compact cards to view full details.
+          </p>
+        </div>
+
+        <!-- Featured Project: Home Energy Coach -->
+        <article class="card showcase-card reveal">
+          <div class="card-top-bar"></div>
+          <div class="showcase-header">
+            <div class="showcase-title-group">
+              <span class="project-num grad-text">01</span>
+              <div>
+                <span class="badge" data-i18n="p1_badge">Featured · Forecasting &amp; Microservice</span>
+                <h3 data-i18n="p1_title">Home Energy Coach: Analytics Service</h3>
+              </div>
+            </div>
+            <div class="showcase-links">
+              <a href="https://github.com/Madhusudan006/Personalized_Green_habit_Recommender" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary" data-i18n="btn_github_repo">
+                GitHub Repo ↗
+              </a>
+            </div>
+          </div>
+
+          <div class="showcase-body">
+            <ul class="project-highlights">
+              <li data-i18n="p1_b1">Built and containerized the R analytics microservice for a 6-person High Integrity Systems team project using Docker and a Plumber REST API.</li>
+              <li data-i18n="p1_b2">Ingested live SMARD and UBA electricity data to forecast 3-hour low-carbon green windows using Harmonic ARIMA models.</li>
+              <li data-i18n="p1_b3">Verified service reliability with a full automated unit test suite and a 28-day rolling-origin live back-test.</li>
+            </ul>
+
+            <div class="metrics-panel">
+              <div class="metric-tile">
+                <span class="metric-value grad-text">38 / 38</span>
+                <span class="metric-label" data-i18n="p1_m1">Unit Tests Passing</span>
+              </div>
+              <div class="metric-tile">
+                <span class="metric-value grad-text">71.4%</span>
+                <span class="metric-label" data-i18n="p1_m2">3-Hour Window Overlap</span>
+              </div>
+              <div class="metric-tile">
+                <span class="metric-value grad-text">28-Day</span>
+                <span class="metric-label" data-i18n="p1_m3">Rolling Live Back-Test</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="showcase-footer">
+            <div class="tags">
+              <span>Docker</span>
+              <span>R</span>
+              <span>Plumber REST API</span>
+              <span>testthat</span>
+              <span>Harmonic ARIMA</span>
+              <span>PlantUML</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Compact Hover/Tap Expandable Projects Grid -->
+        <div class="compact-project-grid">
+          <!-- Project 02: AI Intruder Detection System -->
+          <article class="card compact-card reveal" tabindex="0">
+            <div class="card-top-bar"></div>
+            <div class="compact-head">
+              <span class="badge" data-i18n="p2_badge">Computer Vision · MQTT &amp; ETL</span>
+              <span class="expand-indicator" aria-hidden="true">+</span>
+            </div>
+
+            <h3 data-i18n="p2_title">AI Intruder Detection System</h3>
+            <p class="compact-summary" data-i18n-html="p2_summary">
+              End-to-end Python pipeline ingesting 40,000+ image and sensor records via MQTT with <strong>0.8965 mAP</strong> inference accuracy.
+            </p>
+
+            <div class="tags">
+              <span>Python</span>
+              <span>MQTT</span>
+              <span>Custom ETL</span>
+              <span>Computer Vision</span>
+            </div>
+
+            <!-- Smoothly Expandable Details -->
+            <div class="expandable-content">
+              <div class="expandable-inner">
+                <div class="compact-metrics">
+                  <span><strong>0.8965</strong> mAP</span>
+                  <span><strong>40,000+</strong> <span data-i18n="p2_m_records">Records</span></span>
+                  <span><strong>MQTT</strong> Streaming</span>
+                </div>
+                <ul class="project-highlights">
+                  <li data-i18n="p2_b1">Developed an end-to-end Python pipeline to ingest, clean, and preprocess large-scale image and sensor datasets (40,000+ records) for predictive modelling.</li>
+                  <li data-i18n="p2_b2">Implemented statistical feature engineering and evaluated model accuracy metrics to optimize inference performance (achieving 0.8965 mAP).</li>
+                  <li data-i18n="p2_b3">Applied lightweight data messaging protocols (MQTT) and custom ETL logic to automate continuous data transfer and ingestion into centralized storage.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="compact-footer">
+              <span class="expand-hint" data-i18n="expand_hint">Hover or tap for details</span>
+              <a href="https://github.com/Madhusudan006/AI-Intruder-Detection-System" target="_blank" rel="noopener noreferrer" class="compact-link">
+                GitHub ↗
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 03: ATM Financial & Transaction Dashboard -->
+          <article class="card compact-card reveal delay-1" tabindex="0">
+            <div class="card-top-bar"></div>
+            <div class="compact-head">
+              <span class="badge" data-i18n="p3_badge">Interactive Analytics · BI</span>
+              <span class="expand-indicator" aria-hidden="true">+</span>
+            </div>
+
+            <h3 data-i18n="p3_title">ATM Financial &amp; Transaction Dashboard</h3>
+            <p class="compact-summary" data-i18n="p3_summary">
+              Financial and transaction analytics dashboard built with Power BI DAX time-intelligence and Python Streamlit.
+            </p>
+
+            <div class="tags">
+              <span>Python</span>
+              <span>Streamlit</span>
+              <span>Power BI</span>
+              <span>DAX</span>
+            </div>
+
+            <!-- Smoothly Expandable Details -->
+            <div class="expandable-content">
+              <div class="expandable-inner">
+                <div class="compact-metrics">
+                  <span><strong>DAX</strong> Time-Intelligence</span>
+                  <span><strong>Dual UI</strong> BI + Web</span>
+                </div>
+                <ul class="project-highlights">
+                  <li data-i18n="p3_b1">Designed an interactive financial and transaction analytics dashboard tracking cash flow, volume trends, and regional ATM performance.</li>
+                  <li data-i18n="p3_b2">Implemented DAX time-intelligence measures in Power BI alongside a Python Streamlit web interface for self-service exploration.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="compact-footer">
+              <span class="expand-hint" data-i18n="expand_hint">Hover or tap for details</span>
+              <a href="https://github.com/Madhusudan006/ATM-Transaction-Analysis-PowerBI" target="_blank" rel="noopener noreferrer" class="compact-link">
+                GitHub ↗
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Balanced Data + DevOps Skills Section + Upgraded Languages -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker" data-i18n="skills_kicker">03 / Technical Capabilities</span>
+          <h2 class="section-title" data-i18n="skills_title">Skills &amp; Engineering Stack</h2>
+        </div>
+
+        <div class="skills-bento">
+          <div class="card skill-domain reveal">
+            <div class="card-top-bar"></div>
+            <div class="skill-domain-head">
+              <h3 data-i18n="sk1_title">Data Engineering &amp; Pipelines</h3>
+              <span class="focus-pill primary" data-i18n="pill_core">Core</span>
+            </div>
+            <div class="skill-pills">
+              <span>Python</span>
+              <span>SQL</span>
+              <span>R (tidyverse, plumber)</span>
+              <span>Custom ETL</span>
+              <span>REST APIs</span>
+              <span>MQTT Messaging</span>
+            </div>
+          </div>
+
+          <div class="card skill-domain reveal delay-1">
+            <div class="card-top-bar"></div>
+            <div class="skill-domain-head">
+              <h3 data-i18n="sk2_title">DevOps, Containers &amp; Infrastructure</h3>
+              <span class="focus-pill primary" data-i18n="pill_core">Core</span>
+            </div>
+            <div class="skill-pills">
+              <span>Docker</span>
+              <span>WSL2 / Linux</span>
+              <span>Git &amp; GitHub</span>
+              <span>PowerShell</span>
+              <span>Automated Testing</span>
+              <span>HTML / CSS / JS</span>
+            </div>
+          </div>
+
+          <div class="card skill-domain reveal">
+            <div class="card-top-bar"></div>
+            <div class="skill-domain-head">
+              <h3 data-i18n="sk3_title">Data Science &amp; Analytics</h3>
+              <span class="focus-pill" data-i18n="pill_analytics">Modeling &amp; BI</span>
+            </div>
+            <div class="skill-pills">
+              <span>Feature Engineering</span>
+              <span>Harmonic ARIMA</span>
+              <span>Model Evaluation (mAP)</span>
+              <span>Power BI (DAX)</span>
+              <span>Streamlit</span>
+            </div>
+          </div>
+
+          <div class="card skill-domain reveal delay-1">
+            <div class="card-top-bar"></div>
+            <div class="skill-domain-head">
+              <h3 data-i18n="sk4_title">Architecture &amp; Operations</h3>
+              <span class="focus-pill" data-i18n="pill_systems">Systems</span>
+            </div>
+            <div class="skill-pills">
+              <span>System Architecture</span>
+              <span>PlantUML</span>
+              <span>SOP Documentation</span>
+              <span>VS Code</span>
+              <span>LaTeX</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Upgraded Languages Section -->
+        <div class="languages-block reveal">
+          <div class="languages-header">
+            <h3 data-i18n="lang_title">Languages</h3>
+          </div>
+          <div class="languages-grid">
+            <div class="card lang-card">
+              <div class="card-top-bar"></div>
+              <div class="lang-card-top">
+                <div>
+                  <span class="lang-name" data-i18n="lang_en_name">English</span>
+                  <span class="lang-sub" data-i18n="lang_en_sub">Full Professional Proficiency</span>
+                </div>
+                <span class="lang-badge grad-text">IELTS C1</span>
+              </div>
+              <div class="lang-bar-track" aria-hidden="true">
+                <div class="lang-bar-fill" style="width: 90%;"></div>
+              </div>
+            </div>
+
+            <div class="card lang-card">
+              <div class="card-top-bar"></div>
+              <div class="lang-card-top">
+                <div>
+                  <span class="lang-name" data-i18n="lang_de_name">German</span>
+                  <span class="lang-sub" data-i18n="lang_de_sub">Elementary · Actively Improving</span>
+                </div>
+                <span class="lang-badge grad-text">A2</span>
+              </div>
+              <div class="lang-bar-track" aria-hidden="true">
+                <div class="lang-bar-fill" style="width: 40%;"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="card contact-box reveal">
+          <div class="card-top-bar"></div>
+          <span class="section-kicker" data-i18n="contact_kicker">04 / Contact</span>
+          <h2 class="section-title" data-i18n="contact_title">Let's Connect</h2>
+          <p data-i18n="contact_desc">
+            Interested in collaborating, discussing data and infrastructure challenges, or exploring how I can contribute to your engineering team? Feel free to reach out.
+          </p>
+
+          <div class="contact-details">
+            <a href="mailto:madhusudanambulkar@gmail.com" class="contact-detail-item">
+              ✉ madhusudanambulkar@gmail.com
+            </a>
+            <a href="tel:+4915510820982" class="contact-detail-item">
+              ☎ +49 15510820982
+            </a>
+            <span class="contact-detail-item">
+              ⌖ Frankfurt am Main, Germany
+            </span>
+          </div>
+
+          <div class="contact-actions">
+            <button id="copyEmailBtn" class="btn btn-primary" data-email="madhusudanambulkar@gmail.com" data-i18n="btn_copy_email">
+              Copy Email Address
+            </button>
+            <a href="https://github.com/Madhusudan006" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              GitHub ↗
+            </a>
+            <a href="https://www.linkedin.com/in/madhusudan-ambulkar" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              LinkedIn ↗
+            </a>
+          </div>
+          <p id="copyFeedback" class="copy-feedback" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> Madhusudan Ambulkar · <span data-i18n="footer_note">Built from scratch &amp; hosted on GitHub Pages</span></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
